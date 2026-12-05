@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta name="description" content="Um cantinho organizado para os trabalhos, provas e pequenas vitórias do semestre.">
+  <title>Meu Semestre — organizar com calma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-icon"><i data-lucide="notebook-pen"></i></span><span>meu semestre<span class="brand-dot">.</span></span></a>
+      <div class="top-right"><span class="today-chip"><i data-lucide="calendar-days"></i><span id="today-label"></span></span><button class="avatar" aria-label="Perfil">J</button></div>
+    </header>
+    <section class="welcome"><div><div class="eyebrow"><span class="eyebrow-rule"></span>SEU ESPAÇO DE ESTUDOS</div><h1>Um passo de cada vez<span class="period">.</span></h1><p>Organize as entregas, respire e siga no seu ritmo.</p></div><button class="add-button" id="open-form"><i data-lucide="plus"></i> Nova tarefa</button></section>
+    <section class="summary-grid" aria-label="Resumo das tarefas">
+      <article class="summary-card glass"><span class="summary-label">Tarefas neste semestre</span><span class="summary-icon sage"><i data-lucide="list-checks"></i></span><strong id="total-count">0</strong><small>Pequenos passos também contam.</small></article>
+      <article class="summary-card glass"><span class="summary-label">Ainda por fazer</span><span class="summary-icon peach"><i data-lucide="hourglass"></i></span><strong id="pending-count">0</strong><small>Uma coisa de cada vez.</small></article>
+      <article class="summary-card glass"><span class="summary-label">Já concluídas</span><span class="summary-icon lilac"><i data-lucide="circle-check"></i></span><strong id="done-count">0</strong><small id="progress-label">Você está começando.</small></article>
+      <article class="note-card"><i data-lucide="sparkles"></i><span>LEMBRETE AMIGO</span><strong>Não precisa<br>resolver tudo hoje.</strong><small>Seu progresso já está acontecendo.</small></article>
+    </section>
+    <section class="tasks-section">
+      <div class="section-title"><div><span class="section-kicker">PLANEJAMENTO LEVE</span><h2>Minha lista<span class="period">.</span></h2></div><button id="clear-done" class="clear-button">Limpar concluídas <i data-lucide="arrow-up-right"></i></button></div>
+      <div class="toolbar"><div class="filters" role="group" aria-label="Filtrar tarefas"><button class="filter active" data-filter="all">Todas <span id="all-badge">0</span></button><button class="filter" data-filter="pending">Pendentes</button><button class="filter" data-filter="done">Concluídas</button></div><label class="search"><i data-lucide="search"></i><input id="task-search" type="search" placeholder="Buscar tarefa ou matéria…" aria-label="Buscar tarefas"></label></div>
+      <div id="task-list" class="task-list"></div>
+      <div id="empty-state" class="empty-state hidden"><span class="empty-illustration"><i data-lucide="notebook-tabs"></i></span><strong id="empty-title">Sua lista está em branco.</strong><span id="empty-copy">Adicione uma tarefa e organize seu próximo passo.</span><button class="add-link" id="empty-add">Criar primeira tarefa <i data-lucide="arrow-up-right"></i></button></div>
+    </section>
+    <footer><span>Feito com carinho <b>♥</b> e JavaScript.</span><span>Um semestre de cada vez.</span></footer>
+  </main>
+  <dialog id="task-dialog" class="dialog"><form id="task-form"><div class="dialog-heading"><div><span class="section-kicker">MAIS UM PASSO</span><h2>Nova tarefa<span class="period">.</span></h2></div><button type="button" id="close-dialog" class="close-button" aria-label="Fechar"><i data-lucide="x"></i></button></div><label class="field">O que precisa fazer?<input id="title-input" name="title" maxlength="100" placeholder="Ex.: Entregar trabalho de algoritmos" required></label><label class="field">Matéria<input id="subject-input" name="subject" maxlength="50" placeholder="Ex.: Introdução à programação" required></label><div class="field-row"><label class="field">Prazo<input id="date-input" name="date" type="date" required></label><label class="field">Prioridade<select id="priority-input" name="priority"><option value="normal">Tranquila</option><option value="high">Importante</option></select></label></div><button class="save-button" type="submit"><i data-lucide="check"></i> Guardar tarefa</button></form></dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="https://unpkg.com/lucide@latest"></script><script src="app.js"></script>
+</body>
+</html>
