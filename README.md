@@ -20,6 +20,10 @@ Um organizador simples de tarefas da faculdade, feito para praticar os fundament
 
 O projeto não precisa de instalação, bibliotecas ou conta. Ele é intencionalmente pequeno para que cada parte possa ser entendida e alterada durante os estudos.
 
+## Direção visual
+
+A interface combina a fonte Space Grotesk nos títulos e Manrope nos textos com tons de azul-ardósia, verde-lima e fundo claro. Os cartões, filtros e botões seguem uma hierarquia consistente; os espaçamentos e o layout se ajustam para telas menores.
+
 ## Como abrir
 
 1. Baixe ou clone este repositório.
@@ -36,7 +40,8 @@ Projeto-JavaScript/
 └── public/
     ├── index.html  # estrutura da página
     ├── style.css   # visual e layout responsivo
-    └── app.js      # tarefas, filtros e armazenamento
+    ├── app.js      # tarefas, filtros e armazenamento
+    └── favicon.svg # símbolo do projeto no navegador
 ```
 
 ## Próximas ideias
@@ -47,4 +52,4 @@ Projeto-JavaScript/
 
 ## Fontes visuais
 
-Os ícones são da biblioteca Lucide e as fontes DM Sans e Playfair Display são carregadas do Google Fonts quando há conexão com a internet. A lista e as funções principais trabalham localmente.
+Os ícones são da biblioteca Lucide e as fontes Space Grotesk e Manrope são carregadas do Google Fonts quando há conexão com a internet. A lista e as funções principais trabalham localmente.
